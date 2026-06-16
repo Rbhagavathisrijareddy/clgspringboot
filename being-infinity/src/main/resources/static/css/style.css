@@ -1,0 +1,35 @@
+h1{
+    color:blue;
+}
+#heading-2{
+    color: yellow;
+}
+.heading{
+    color: red;
+}
+#para{
+    border: 2px;
+    border-style: solid;
+    border-color: green;
+    padding: 20px;
+}
+#navbar{
+    border: 2px solid black;
+    padding: 15px;
+    background-color: brown;
+    text-align: center;
+
+}
+#navbar a{
+    text-decoration: none;
+    padding: 10px;
+    color: aquamarine;
+}
+#navbar a:hover{
+    background-color: rgb(220, 121, 121);
+    color: yellow;
+}
+body{
+    margin: 0;
+
+}
